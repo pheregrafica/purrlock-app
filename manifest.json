@@ -1,0 +1,13 @@
+{
+  "background_color": "#8e4906",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Purrlock",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Purrlock",
+  "start_url": "/",
+  "theme_color": "#f3dc4a",
+  "id": "Purrlock",
+  "description": "Purrlock"
+}
